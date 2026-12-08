@@ -1,0 +1,24 @@
+LABORATORUL 8 - LUCRAREA A SI LUCRAREA B
+
+Lucrarea A:
+- exercitiu-git: README.md, salut.py si .gitignore
+- exercitiu-2: README.md
+- istoricul local contine commit-urile pentru clone, add, commit, pull si push
+
+Lucrarea B, comanda:
+python inventar.py tinte.json --prag 1000
+
+Tinte citite: 6
+sar peste 192.168.56.103 : port invalid abc
+ssh: [22]
+http: [80, 8080]
+mysql: [3306]
+necunoscut: [5432]
+Peste 1000: ['192.168.56.102', '192.168.56.103', '192.168.56.104']
+Raport salvat in raport_inventar.json
+
+Control suplimentar:
+- pragul implicit 1024 functioneaza;
+- inventar.py se compileaza fara erori;
+- raport_inventar.json este JSON valid;
+- istoricul contine pornirea, 10 reparatii si raportul final.

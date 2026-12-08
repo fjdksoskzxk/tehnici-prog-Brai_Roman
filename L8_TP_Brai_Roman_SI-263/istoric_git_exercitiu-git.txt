@@ -1,0 +1,16 @@
+7913a7f Raportul uneltei reparate
+4e94222 Mut return dupa bucla si elimin IP-urile duplicate
+6fe1d99 Corectez lista de porturi pentru fiecare serviciu
+2e49553 ValueError: sar peste porturile invalide
+644c8cd TypeError la prag: folosesc type=int in argparse
+e672e93 KeyError: folosesc serviciu necunoscut implicit
+630cee2 NameError: iterez prin tinte
+4d85efa TypeError: afisez numarul cu f-string
+faef2d8 NoneType: incarca intoarce lista de tinte
+a2c01bb IndentationError: indentez citirea JSON
+2b4a4ec SyntaxError: adaug doua puncte la incarca
+e3cc9b3 Pornire: inventar.py stricat
+9c11860 Ignor mediul virtual
+9aef65a Actualizez README.md
+0c8c2b9 Adaug salut.py
+ef53164 Initial commit
